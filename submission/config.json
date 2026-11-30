@@ -1,0 +1,1 @@
+{"advanced": true, "ranker": "ranker-v5-reg.json", "rescue": true, "rescue_after": 2, "rescue_disabled": ["sibling-column", "grouped-count"]}

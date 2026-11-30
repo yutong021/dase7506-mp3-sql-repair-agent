@@ -1,0 +1,676 @@
+{
+  "split": "train",
+  "n_tasks": 480,
+  "styles": {
+    "color_description": {
+      "style": "lower",
+      "counts": {
+        "lower": 1
+      }
+    },
+    "characteristic_name": {
+      "style": "lower",
+      "counts": {
+        "lower": 1
+      }
+    },
+    "country": {
+      "style": "title",
+      "counts": {
+        "title": 5,
+        "upper": 1
+      }
+    },
+    "name": {
+      "style": "title",
+      "counts": {
+        "title": 9,
+        "mixed": 3
+      }
+    },
+    "payment_method_code": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "label": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "job": {
+      "style": "lower",
+      "counts": {
+        "lower": 1
+      }
+    },
+    "payment_method": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "membership_card": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "shipping_method_code": {
+      "style": "mixed",
+      "counts": {
+        "mixed": 1
+      }
+    },
+    "order_status_code": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "origin": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "destination": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "injury": {
+      "style": "mixed",
+      "counts": {
+        "mixed": 2
+      }
+    },
+    "title": {
+      "style": "title",
+      "counts": {
+        "mixed": 1,
+        "lower": 1,
+        "title": 2,
+        "upper": 1
+      }
+    },
+    "first_name": {
+      "style": "title",
+      "counts": {
+        "title": 4,
+        "upper": 1
+      }
+    },
+    "last_name": {
+      "style": "title",
+      "counts": {
+        "title": 3,
+        "upper": 1
+      }
+    },
+    "city": {
+      "style": "title",
+      "counts": {
+        "title": 2,
+        "lower": 1
+      }
+    },
+    "service_type_code": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "sex": {
+      "style": "upper",
+      "counts": {
+        "upper": 4
+      }
+    },
+    "catalog_publisher": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "wifi": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "complaint_type_code": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "clubname": {
+      "style": "title",
+      "counts": {
+        "title": 2,
+        "mixed": 1
+      }
+    },
+    "brand": {
+      "style": "title",
+      "counts": {
+        "title": 2
+      }
+    },
+    "team": {
+      "style": "title",
+      "counts": {
+        "upper": 1,
+        "title": 2
+      }
+    },
+    "director": {
+      "style": "title",
+      "counts": {
+        "title": 3
+      }
+    },
+    "city_code": {
+      "style": "upper",
+      "counts": {
+        "upper": 2
+      }
+    },
+    "dept_name": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "ppos": {
+      "style": "lower",
+      "counts": {
+        "lower": 2
+      }
+    },
+    "product_name": {
+      "style": "title",
+      "counts": {
+        "lower": 2,
+        "title": 3
+      }
+    },
+    "firstname": {
+      "style": "title",
+      "counts": {
+        "title": 2,
+        "upper": 1
+      }
+    },
+    "gender": {
+      "style": "lower",
+      "counts": {
+        "lower": 1
+      }
+    },
+    "customer_name": {
+      "style": "title",
+      "counts": {
+        "title": 2
+      }
+    },
+    "order_status": {
+      "style": "title",
+      "counts": {
+        "title": 3
+      }
+    },
+    "state_county": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "hometown": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "incident_type_code": {
+      "style": "upper",
+      "counts": {
+        "upper": 1
+      }
+    },
+    "month": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "max_page_size": {
+      "style": "upper",
+      "counts": {
+        "upper": 1
+      }
+    },
+    "dlocation": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "home_city": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "affiliation": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "position": {
+      "style": "title",
+      "counts": {
+        "title": 1,
+        "lower": 1
+      }
+    },
+    "onscholarship": {
+      "style": "upper",
+      "counts": {
+        "upper": 1
+      }
+    },
+    "location": {
+      "style": "title",
+      "counts": {
+        "title": 3
+      }
+    },
+    "building_short_name": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "document_type_code": {
+      "style": "upper",
+      "counts": {
+        "upper": 1
+      }
+    },
+    "prof_high_degree": {
+      "style": "title",
+      "counts": {
+        "title": 1,
+        "upper": 1
+      }
+    },
+    "decor": {
+      "style": "lower",
+      "counts": {
+        "lower": 2
+      }
+    },
+    "type": {
+      "style": "title",
+      "counts": {
+        "title": 1,
+        "lower": 1
+      }
+    },
+    "campus": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "result": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "lastname": {
+      "style": "title",
+      "counts": {
+        "title": 1,
+        "upper": 1
+      }
+    },
+    "competition": {
+      "style": "mixed",
+      "counts": {
+        "mixed": 1
+      }
+    },
+    "class": {
+      "style": "title",
+      "counts": {
+        "title": 1,
+        "mixed": 1
+      }
+    },
+    "main_industry": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "division": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "policy_type_code": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "card_type_code": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "nationality": {
+      "style": "title",
+      "counts": {
+        "title": 3
+      }
+    },
+    "product": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "participant_details": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "document_name": {
+      "style": "mixed",
+      "counts": {
+        "mixed": 1
+      }
+    },
+    "county": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "interaction_type": {
+      "style": "lower",
+      "counts": {
+        "lower": 2
+      }
+    },
+    "fname": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "lname": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "college": {
+      "style": "title",
+      "counts": {
+        "title": 2
+      }
+    },
+    "gender_code": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "rating": {
+      "style": "upper",
+      "counts": {
+        "upper": 1
+      }
+    },
+    "decision": {
+      "style": "lower",
+      "counts": {
+        "lower": 1
+      }
+    },
+    "region_name": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "state_province_county": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "cust_name": {
+      "style": "lower",
+      "counts": {
+        "lower": 1
+      }
+    },
+    "local_authority": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "player": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "text": {
+      "style": "lower",
+      "counts": {
+        "lower": 1
+      }
+    },
+    "relationship": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "attribute_name": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "staff_first_name": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "staff_last_name": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "temporary_acting": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "pilot": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "studio": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "sportname": {
+      "style": "title",
+      "counts": {
+        "title": 2
+      }
+    },
+    "apt_type_code": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "state": {
+      "style": "title",
+      "counts": {
+        "title": 2
+      }
+    },
+    "semester": {
+      "style": "title",
+      "counts": {
+        "title": 1
+      }
+    },
+    "crs_code": {
+      "style": "upper",
+      "counts": {
+        "upper": 1
+      }
+    },
+    "role_code": {
+      "style": "lower",
+      "counts": {
+        "lower": 1
+      }
+    },
+    "product_description": {
+      "style": "lower",
+      "counts": {
+        "lower": 1
+      }
+    }
+  },
+  "aliases": [
+    {
+      "column": "onscholarship",
+      "source": "1",
+      "target": "Y"
+    },
+    {
+      "column": "prof_high_degree",
+      "source": "masters",
+      "target": "MA"
+    },
+    {
+      "column": "result",
+      "source": "nomination",
+      "target": "Nominated"
+    },
+    {
+      "column": "type",
+      "source": "backvocal",
+      "target": "back"
+    },
+    {
+      "column": "gender_code",
+      "source": "f",
+      "target": "Female"
+    },
+    {
+      "column": "city",
+      "source": "new york",
+      "target": "new york city"
+    }
+  ],
+  "bindings": [
+    {
+      "column": "customer_payment_method_code",
+      "source": "credit card",
+      "target_column": "payment_method_code",
+      "target": "Credit Card"
+    },
+    {
+      "column": "item_order_quantity",
+      "source": "fedex",
+      "target_column": "shipping_method_code",
+      "target": "FedEx"
+    },
+    {
+      "column": "order_item_status",
+      "source": "on road",
+      "target_column": "order_status",
+      "target": "On Road"
+    },
+    {
+      "column": "order_item_status",
+      "source": "shipped",
+      "target_column": "order_status",
+      "target": "Shipped"
+    },
+    {
+      "column": "dimensions",
+      "source": "a4",
+      "target_column": "max_page_size",
+      "target": "A4"
+    },
+    {
+      "column": "position",
+      "source": "600",
+      "target_column": "major",
+      "target": "600"
+    },
+    {
+      "column": "bedtype",
+      "source": "traditional",
+      "target_column": "decor",
+      "target": "traditional"
+    },
+    {
+      "column": "location",
+      "source": "san francisco state university",
+      "target_column": "campus",
+      "target": "San Francisco State University"
+    },
+    {
+      "column": "state",
+      "source": "sonoma",
+      "target_column": "county",
+      "target": "Sonoma"
+    },
+    {
+      "column": "appelation",
+      "source": "sonoma",
+      "target_column": "county",
+      "target": "Sonoma"
+    },
+    {
+      "column": "class_code",
+      "source": "acct-211",
+      "target_column": "crs_code",
+      "target": "ACCT-211"
+    }
+  ],
+  "purpose": "Reusable categorical normalization, no task IDs or SQL answers."
+}

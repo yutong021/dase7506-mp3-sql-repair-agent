@@ -1,0 +1,77 @@
+{
+  "split": "test",
+  "name": "test-ablation-all-rescues",
+  "inference_device": "cpu",
+  "inference_dtype": "float32",
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "queue_wait_seconds": 0,
+  "platform": "Linux-6.8.0-100-generic-aarch64-with-glibc2.41",
+  "python": "3.12.16",
+  "source_sha256": "455253d3d812192ebd1a7922d414ab92a1c3cc9bacec0fb31f4e221bfb87734c",
+  "export_files_sha256": {
+    "ablation-all-rescues.json": "921ac9de86d45c25b32d3c76819a19efe18bcd1a284a2043ce9e314922302347",
+    "ablation-hints-only.json": "0ac84f1db58bba0312dbf5390056ad1f5e197644764e5c1d20c4a6c391f6524b",
+    "ablation-no-rescue.json": "0d1e97cd6d88ee82ce1554ded1178e2656f29ddf9992cbe6fc43527a3ce06581",
+    "advanced.py": "29fd4fd6ed1d4c0bc205b4529d531be27da6db24440e3eec0fb148745fae7505",
+    "binding.py": "615074f3536bffccb1cf2cd3739f6a167a44a9201b8d547a4025d7b8694e551d",
+    "config.json": "0e3530af46d7217cafa82a91c5f17221928b2968a8449a252138bdf0da2d1e99",
+    "errors.py": "5cea457a49f716732960576332229bc65e1795b13acd977d17bd4219dbe07d18",
+    "extra.py": "e77868284583dc1ae95e420a13988a5016bfa9f832bd00074054e2b38b27c757",
+    "planner.py": "bb0f8b6cade2cbaecea48db8fe0d6542fd87b628054e1dab0c601d32f5ce3036",
+    "ranker-v5-reg.json": "3d956c2064e89cfa59566ef7726e2b4be88bb369533cec5e4e46a3048d29f2b5",
+    "ranking.py": "e0b3e0fe724a7870e155de5735c9848ade4a2430e94fd77cc5b05c732b1b64ce",
+    "rescue.py": "c690a7eb8456f12e6a6f840b9bc118a7e4d32a32cc4d1539e63783110b95b9a8",
+    "submission.py": "455253d3d812192ebd1a7922d414ab92a1c3cc9bacec0fb31f4e221bfb87734c",
+    "value-profiles.json": "93f59adec5ed2de1187138dac320323711232bb60bef8ba33ce184a4779d2e99",
+    "values.py": "a0581dd3849b8c31656b195a3338ecded26e4d03d760499be119e6edbb8b46bb",
+    "vocabulary.json": "1b16e3240f8ebcde5a7c319998c1e1ce5c7ef4ad69a43fb723534024f8170339"
+  },
+  "config": "ablation-all-rescues.json",
+  "phases": [
+    {
+      "command": [
+        "/usr/local/bin/python",
+        "-m",
+        "mp3_sql.predict",
+        "--split",
+        "test",
+        "--workers",
+        "4",
+        "--output",
+        "/work/outputs/test-ablation-all-rescues.json",
+        "--method",
+        "/work/submission/submission.py",
+        "--checkpoint",
+        "/work/submission/ablation-all-rescues.json"
+      ],
+      "wall_seconds": 17.20312548799984,
+      "cpu_seconds": 29.207454,
+      "max_rss_kib_cumulative": 55316
+    },
+    {
+      "command": [
+        "/usr/local/bin/python",
+        "-m",
+        "mp3_sql.score",
+        "--split",
+        "test",
+        "--workers",
+        "4",
+        "--predictions",
+        "/work/outputs/test-ablation-all-rescues.json",
+        "--output",
+        "/work/outputs/test-ablation-all-rescues-score.json"
+      ],
+      "wall_seconds": 18.71103688800008,
+      "cpu_seconds": 48.613730000000004,
+      "max_rss_kib_cumulative": 55316
+    }
+  ],
+  "total_wall_seconds": 35.91416237599992,
+  "total_cpu_seconds": 77.821184
+}
